@@ -121,7 +121,7 @@ located inside the **docs/** folder.
 ## 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/monosijray/AI-Customer-Support-Automation-System.git
 ```
 
 ---
