@@ -1,0 +1,23 @@
+ABC Technologies Frequently Asked Questions
+
+Q: How do I reset my password?
+A: Click "Forgot Password" on the login page and follow the instructions sent to your registered email.
+
+Q: How do I update my profile?
+A: Navigate to Account Settings and select "Edit Profile".
+
+Q: How long does account activation take?
+A: Activation emails are sent immediately and expire after 24 hours.
+
+Q: How can I download invoices?
+A: Invoices can be downloaded from the Billing section of the customer portal.
+
+Q: How do I contact support?
+A: Support is available through email, live chat, and phone.
+
+Q: I cannot make a payment.
+
+A:
+Please verify your card details, ensure sufficient funds,
+or try another payment method.
+If the problem continues, contact Billing Support.

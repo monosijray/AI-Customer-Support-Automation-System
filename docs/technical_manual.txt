@@ -1,0 +1,30 @@
+ABC Technologies Technical Manual
+
+Login Issues
+------------
+Users should verify their username and password before attempting another login.
+Accounts are locked after five unsuccessful login attempts.
+
+Installation Issues
+-------------------
+The application requires Python 3.10 or later.
+At least 4 GB RAM is recommended.
+
+File Upload Errors
+------------------
+Supported file formats:
+- PDF
+- PNG
+- JPG
+- DOCX
+
+Files larger than 50 MB may cause upload failures.
+
+Application Crashes
+-------------------
+Application crashes during file uploads may occur because of:
+- Unsupported file types
+- Corrupted files
+- Insufficient memory
+
+Users should restart the application and try again.

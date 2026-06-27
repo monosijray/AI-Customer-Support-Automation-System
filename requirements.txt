@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-community
+langchain-core
+langchain-ollama
+ollama
+faiss-cpu
+sentence-transformers
+pypdf
+tiktoken
+sqlite-utils
+python-dotenv
